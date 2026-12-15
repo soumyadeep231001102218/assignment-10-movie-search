@@ -8,3 +8,6 @@ A responsive React movie search experience featuring debounced querying, request
 - Movie Details modal displaying plot, cast, director, awards, box office, and IMDb / Rotten Tomatoes / Metacritic ratings
 - Pagination (10 titles per page)
 - Favorites drawer: add, remove, and select saved titles to inspect full details
+
+## Live Deployment
+Once deployed, the live site can be viewed at: [https://soumyadeep231001102218.github.io/assignment-10-movie-search/](https://soumyadeep231001102218.github.io/assignment-10-movie-search/)
